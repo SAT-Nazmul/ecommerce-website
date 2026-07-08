@@ -786663,7 +786663,6 @@ pm2 save
 Find what starts it twice
 On EC2:
 
-
 # Deploy/cron scripts
 grep -r "pm2 start" /home/ubuntu --include="*.sh" 2>/dev/null
 # systemd (pm2 startup)
@@ -786740,7 +786739,6 @@ taxonomy_item_id | taxonomy_item_code                  | taxonomy_id | image    
 |               64 | 100-recycled-australian-hdpe        |           2 | NULL                                                                                                         | NULL                                                                                                                                                                         | 100% RecycledAustralian HDPE         |          |      NULL |    NULL |          0 |      1 | NULL  | 100% Recycled Australian HDPE         | NULL              |
 |               65 | telescopic-adjustment               |           2 | NULL                                                                                                         | NULL                                                                                                                                                                         | Telescopic Adjustment                 |          |      NULL |    NULL |          0 |      1 | NULL  | Telescopic Adjustment                 | NULL              |
 +------------------+-------------------------------------+-------------+---------------------------------------------------------------------------------------------
-
 
 
 
